@@ -107,8 +107,8 @@ const PortfolioData = {
 
   skills: {
     languages: ["Python", "Java", "C#", "SQL", "HTML", "CSS", "Javascript", "PHP"],
-    frameworks: ["React", "Flutter", "Tailwind CSS"],
-    developerTools: ["Git", "Figma", "Bluehost", "Unity"],
+    frameworks: ["React JS", "React Native", "Flutter", "Tailwind CSS"],
+    developerTools: ["Git", "Figma", "Cloudflare", "Bluehost","MySQL Workbench", "Unity"],
     coreFundamentals: [
       "Data Structures",
       "Algorithms",
